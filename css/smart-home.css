@@ -1,0 +1,149 @@
+body {
+  background: #0c141a;
+  color: #bbf7d0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  padding: 0;
+  margin: 0;
+}
+
+header {
+  padding: 20px 40px;
+  border-bottom: 1px solid #22c55e;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header h1 {
+  color: #22c55e;
+  font-size: 32px;
+}
+
+header nav a.button {
+  text-decoration: none;
+  color: #0c141a;
+  background: #22c55e;
+  padding: 8px 20px;
+  border-radius: 12px;
+  font-weight: 600;
+  margin-left: 10px;
+  transition: all 0.3s;
+}
+
+header nav a.button:hover {
+  background: #7ee787;
+  transform: translateY(-3px);
+}
+
+.hero {
+  margin: 50px 20px;
+  text-align: center;
+}
+
+.hero h2 {
+  font-size: 40px;
+  color: #22c55e;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 18px;
+  color: #bbf7d0;
+  max-width: 700px;
+  margin: 0 auto 20px auto;
+}
+
+.hero img {
+  max-width: 80%;
+  border-radius: 16px;
+  border: 2px solid #22c55e;
+  box-shadow: 0 8px 25px rgba(34,197,94,0.4);
+  transition: transform 0.4s, box-shadow 0.4s;
+}
+
+.hero img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 15px 40px rgba(34,197,94,0.6);
+}
+
+.devices ul {
+  list-style: none;
+  padding: 0;
+  margin: 30px auto;
+  max-width: 600px;
+}
+
+.devices ul li {
+  padding: 8px 0;
+  position: relative;
+  font-size: 18px;
+  border-left: 4px solid #22c55e;
+  padding-left: 15px;
+  margin-bottom: 10px;
+  transition: all 0.3s;
+}
+
+.devices ul li:hover {
+  color: #7ee787;
+}
+
+.scenarios {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  max-width: 700px;
+  margin: 40px auto;
+}
+
+.scenarios .card {
+  background: #11162a;
+  border-left: 4px solid #22c55e;
+  padding: 20px;
+  border-radius: 16px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.scenarios .card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 20px #22c55e;
+}
+
+.scenarios .card h3 {
+  font-size: 24px;
+  margin-bottom: 10px;
+  color: #22c55e;
+}
+
+.scenarios .card p {
+  font-size: 16px;
+  color: #bbf7d0;
+}
+
+table {
+  width: 90%;
+  margin: 30px auto;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+th, td {
+  padding: 12px 15px;
+  border-bottom: 1px solid #22c55e;
+}
+
+th {
+  color: #22c55e;
+}
+
+tr:hover td {
+  background: rgba(34,197,94,0.1);
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #bbf7d0;
+  border-top: 1px solid #22c55e;
+  margin-top: 50px;
+}

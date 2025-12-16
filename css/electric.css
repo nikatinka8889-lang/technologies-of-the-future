@@ -1,0 +1,89 @@
+body {
+  color: #f472b6;
+}
+
+.hero {
+  text-align: center;
+  margin: 50px 20px;
+}
+
+.hero h2 {
+  font-size: 36px;
+  color: #f472b6;
+  border-bottom: 3px solid #f472b6;
+  padding-bottom: 5px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  background: #11162a;
+  padding: 15px 20px;
+  border-radius: 12px;
+  border-left: 5px solid #f472b6;
+  max-width: 700px;
+  margin: 20px auto;
+  box-shadow: 0 6px 20px rgba(244,114,182,0.3);
+  line-height: 1.6;
+}
+
+.hero-img {
+  max-width: 80%;
+  border-radius: 16px;
+  border: 3px solid #f472b6;
+  box-shadow: 0 10px 30px rgba(244,114,182,0.3);
+  margin-bottom: 20px;
+  transition: transform 0.4s, box-shadow 0.4s;
+}
+
+.hero-img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 15px 40px rgba(244,114,182,0.6);
+}
+
+.advantages ul {
+  list-style: none;
+  max-width: 700px;
+  margin: 20px auto;
+  padding: 0;
+}
+
+.advantages ul li {
+  background: #11162a;
+  padding: 12px 15px;
+  border-left: 5px solid #f472b6;
+  border-radius: 12px;
+  margin-bottom: 10px;
+  box-shadow: 0 4px 15px rgba(244,114,182,0.3);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.advantages ul li:hover {
+  transform: translateX(5px);
+  box-shadow: 0 6px 20px rgba(244,114,182,0.5);
+}
+
+.examples table {
+  width: 90%;
+  margin: 30px auto;
+  border-collapse: collapse;
+}
+
+.examples th, .examples td {
+  border: 2px solid #f472b6;
+  padding: 12px 15px;
+  border-radius: 8px;
+}
+
+.examples tr:hover td {
+  background: rgba(244,114,182,0.1);
+}
+
+.future p {
+  background: #11162a;
+  padding: 15px 20px;
+  border-radius: 12px;
+  border-left: 5px solid #f472b6;
+  max-width: 700px;
+  margin: 20px auto;
+  box-shadow: 0 6px 20px rgba(244,114,182,0.3);
+}
